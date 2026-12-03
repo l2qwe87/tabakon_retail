@@ -1791,11 +1791,8 @@
 								<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="347"/>
 							</SearchControlAddition>
 							<Events>
-								<Event name="OnEditEnd" callType="After">ТБКТоварыПриОкончанииРедактированияПосле</Event>
 								<Event name="Selection" callType="After">ТБКТоварыВыборПосле</Event>
 								<Event name="BeforeDeleteRow" callType="After">ТБКТоварыПередУдалениемПосле</Event>
-								<Event name="OnActivateRow" callType="After">ТБКТоварыПриАктивизацииСтрокиПосле</Event>
-								<Event name="ChoiceProcessing" callType="After">ТБКТоварыОбработкаВыбораПосле</Event>
 								<Event name="BeforeRowChange" callType="After">ТБКТоварыПередНачаломИзмененияПосле</Event>
 								<Event name="AfterDeleteRow" callType="After">ТБКТоварыПослеУдаленияПосле</Event>
 							</Events>
