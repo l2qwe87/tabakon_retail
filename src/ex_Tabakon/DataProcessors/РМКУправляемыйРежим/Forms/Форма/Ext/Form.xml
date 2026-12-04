@@ -23,75 +23,10 @@
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="632"/>
 			<ChildItems>
-				<UsualGroup name="Группа6" id="770">
-					<Representation>None</Representation>
-					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="771"/>
-					<ChildItems>
-						<PictureDecoration name="СтатусИнтернетаНЕТ" id="767">
-							<Visible>false</Visible>
-							<Title formatted="false">
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Статус интернета есть</v8:content>
-								</v8:item>
-							</Title>
-							<Picture>
-								<xr:Ref>CommonPicture.СтатусИнтернетаНЕТ</xr:Ref>
-								<xr:LoadTransparent>true</xr:LoadTransparent>
-							</Picture>
-							<ContextMenu name="СтатусИнтернетаНЕТКонтекстноеМеню" id="768"/>
-							<ExtendedTooltip name="СтатусИнтернетаНЕТРасширеннаяПодсказка" id="769"/>
-						</PictureDecoration>
-						<PictureDecoration name="СтатусИнтернетаЕсть" id="764">
-							<Visible>false</Visible>
-							<Title formatted="false">
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Статус интернета есть</v8:content>
-								</v8:item>
-							</Title>
-							<Picture>
-								<xr:Ref>CommonPicture.СтатусИнтернетаЕсть</xr:Ref>
-								<xr:LoadTransparent>true</xr:LoadTransparent>
-							</Picture>
-							<ContextMenu name="СтатусИнтернетаЕстьКонтекстноеМеню" id="765"/>
-							<ExtendedTooltip name="СтатусИнтернетаЕстьРасширеннаяПодсказка" id="766"/>
-						</PictureDecoration>
-						<UsualGroup name="Группа7" id="772">
-							<Group>Vertical</Group>
-							<Representation>None</Representation>
-							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="773"/>
-							<ChildItems>
-								<LabelDecoration name="ВерсияР" id="543">
-									<Title formatted="false">
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Версия Р</v8:content>
-										</v8:item>
-									</Title>
-									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-									<ContextMenu name="ВерсияРКонтекстноеМеню" id="544"/>
-									<ExtendedTooltip name="ВерсияРРасширеннаяПодсказка" id="545"/>
-								</LabelDecoration>
-								<LabelDecoration name="ТекстОшибкиПодключенияИнтернета" id="774">
-									<Visible>false</Visible>
-									<TextColor>#000000</TextColor>
-									<Font ref="style:TextFont" height="11" kind="StyleItem" scale="100"/>
-									<Title formatted="false">
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Проверьте интернет</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="ТекстОшибкиПодключенияИнтернетаКонтекстноеМеню" id="775"/>
-									<ExtendedTooltip name="ТекстОшибкиПодключенияИнтернетаРасширеннаяПодсказка" id="776"/>
-								</LabelDecoration>
-							</ChildItems>
-						</UsualGroup>
-					</ChildItems>
-				</UsualGroup>
+				<LabelDecoration name="ИнформацияВерсии" id="807">
+					<ContextMenu name="ИнформацияВерсииКонтекстноеМеню" id="808"/>
+					<ExtendedTooltip name="ИнформацияВерсииРасширеннаяПодсказка" id="809"/>
+				</LabelDecoration>
 				<CommandBar name="ГруппаКоманднаяПанель" id="103">
 					<Title>
 						<v8:item>
