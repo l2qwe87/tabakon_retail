@@ -1769,6 +1769,14 @@
 								<Event name="AfterDeleteRow" callType="After">ТБКТоварыПослеУдаленияПосле</Event>
 							</Events>
 							<ChildItems>
+								<LabelField name="ТоварыНомерСтроки" id="815">
+									<DataPath>Объект.Товары.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>1</Width>
+									<Font height="10" kind="AutoFont"/>
+									<ContextMenu name="ТоварыНомерСтрокиКонтекстноеМеню" id="816"/>
+									<ExtendedTooltip name="ТоварыНомерСтрокиРасширеннаяПодсказка" id="817"/>
+								</LabelField>
 								<InputField name="ТоварыПродавец" id="44">
 									<DataPath>Объект.Товары.Продавец</DataPath>
 									<Visible>false</Visible>
@@ -1781,6 +1789,7 @@
 								</InputField>
 								<PictureField name="ТоварыСтатусУказанияСерий" id="50">
 									<DataPath>Объект.Товары.СтатусУказанияСерий</DataPath>
+									<Visible>false</Visible>
 									<TitleFont ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
@@ -1824,6 +1833,7 @@
 								</LabelField>
 								<PictureField name="ТоварыПроверкаМаркиСтатус" id="568">
 									<DataPath>Объект.Товары.ПроверкаМаркиСтатус</DataPath>
+									<Visible>false</Visible>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
 									<Width>2</Width>
